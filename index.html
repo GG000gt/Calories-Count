@@ -1,0 +1,2557 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)file:///C:/Users/Admin/Downloads/index_16.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAADfElEQVR4nO3dsYoeVRiA4VkJKaxcAgupLFMIgqSwDqS0k4DXIoiEQK7BSwiInWXAOkUIBCxSpjIEJFYWabTeQpivOOzM6/PUh2H+n5fTfHNmLraFPv/+wz8rr895vX16ebHiup+suCjcFEGTImhSBE2KoEkRNCmCJkXQpAiaFEGTMho/GmVf9/eXT5Zc99PXPyy57llNxuR2aFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSbnwfMZ1f/3y3e61tx9/seQePv74+2j9Z98+W3IfZ2SHJkXQpAiaFEGTImhSBE2KoEkRNCmCJkXQpNy66RtYbTLK3rZte3P3zv7FP73bvfTy/vPda6+2r/bfA9fYoUkRNCmCJkXQpAiaFEGTImhSBE2KoEkRNCmnPPU9GWePRtnbbER9FFe/7h+V10+I26FJETQpgiZF0KQImhRBkyJoUgRNiqBJETQphzn1vWqcPR1l3370YLR+r48//7bkuts2+z/uDf7nM47J7dCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJoUQZOy9DUGk+cz3n/zask9rHo2Y6WVz318ePlw99p7f/y5e+1RnvuwQ5MiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIO8xqDiaXj7K8HI9wX+0f7E9PfNxmVj17rMPgywFHYoUkRNCmCJkXQpAiaFEGTImhSBE2KoEkRNCmj0ffkFPe2rTvJvdSicfYZrfoywLatOyVuhyZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KQsPfU9ebn25DTy5JSzF57/v9ihSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYIm5TAfr58cmR+9hX6hyXMiR3k+w8fr4UQETYqgSRE0KYImRdCkCJoUQZMiaFIETcphPl4/GbO+GYxvp1a9TmFiMp6emvzPZ2SHJkXQpAiaFEGTImhSBE2KoEkRNCmCJkXQpCw99b3K5DT51OT0+Sorx9NHOZ29ih2aFEGTImhSBE2KoEkRNCmCJkXQpAiaFEGTcsrR90orx+qr1MfZE3ZoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJuZgs9twHN+Ht08vdndqhSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KaPR95RROf9lMs6esEOTImhSBE2KoEkRNCmCJkXQpAiaFEGTImhS/gUWRIQMOhX6YAAAAABJRU5ErkJggg==">
+  <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAADm0lEQVR4nO3dsYpdVRSA4VyRFFYOQiBVyikEQVKkFiztJJBnCUgQIc/gIwhil1KwTiGCYJEyVUQIk8oiTVKksRpYyNJz839fvXPuzWV+drNY53Rj2Z2HV2+2P4P31/PHF6fN53+w+XA4OgGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSxnMWZnuu9/dn360+/6Pfv1l9/rmbzg65AUgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIO1ktud6r356MDp/89tPl77JO68f/TE6//HXPyx9k/eDG4A0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANI+/L+/wH9tOtvz7PYnsw/4/s/R8Yu7P4/O37rx+eg813MDkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA2tnvBdqe7ZnO6hzNrSez2aHaHiE3AGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApB1uL9DRZntu3v9idH7q9Y+/rD5/+vtcDn//c58dcgOQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBEDa+l6g6WzPX1/9tvRN3tme7dm2PTt09euXo/OXL16Ozh9tdsgNQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaYfbCzS1Pttzbzi78nQ2+zQ1/f9OZ4fG70QbvoPsaNwApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQNp4FOtqen3XLsz3n7tzfQeYGIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtPW9QNN3Tk330kz33nhHGP/kBiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgLTTnYdXbzY/YLpHaLpnZvxOq2Xb7/DaNp3dunzxcnR+e8/PlBuANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS1vcCTU1nS54NZ1emtvcUTU1ndaamv/+5cwOQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBEDa+l6gbdO9Q1PTPUXbtmd1jra3Z5sbgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0s5+Fmjb9qzRttpsz5QbgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0k7Tf2B2iCN7/vhi9DftBiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgLTxLNCU2SH+jelsz5QbgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0t4CbvSEJP1rp/0AAAAASUVORK5CYII=">
+  <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABSklEQVR4nGNkQAPyVe//o4tREzxsE2RE5jPR0jJiANw1pPr8m14zCp/rUi1JFsNCYuBDgFSff1gbwcDAwMDA1qiNIv6r/ioDAwMDg0DwCpIcMOAhwEKsQpjPb0oKQwRmvGBgYGBgEDTew8DAwMAgxmBIlgMGPAQIpgF0n8N8jAuIbYGEBLFpYcBDAGcawOVztlBHFHW/Vu9H4cPUq0P1EwqJAQ8BjDQA8/krn/MoCtF9jg7QQ+L9WRcGBgYGBvXnbxkYGHCHxICHAMFyAMPn5lCfnIzAqg4WEvDcsgV/+TB4QgBX3GMANJ8TAoRyxeAJARiApV5YHMLilNRcQCwY8BDAWQ4QKvvRUz06GPrlAMzlN6E+gQH0tAED79HUwfQTAgMeAkS3B2AA3iJCA+g+HjLtAbJbxbjAkGsVk90zohQMnp4RusCI6x0DAPYMguQF6E55AAAAAElFTkSuQmCC">
+  <link rel="icon" type="image/png" sizes="16x16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA/ElEQVR4nJ2TsWrDMBRFj0TJHGEoeOroLVA0dA5kzBYC/ZaugXxDPyFQ+geCzhlCZo+ZXALGnTJ0aZc8NbKfWtI7PWTO0X0gG865e+q+uCKHtTMA9jf4NFlxmqxUgTA2B3+8PqpzX3KTg+uygOd3nA/ccp9dxeZg5wPOBwCO8322hc3Bo+WU0XIav9VloUrsJXyc7yMskdn5oEoGK0T4YaNK1AZye5KtvnO/RWzQ7WYAfL68DSDtLBGMFxuqpk0kAl3C3W5G1bSMFz/rJe+galrqs8T5EGERV007aGD6L1H2q8siEUvTPwV9kUSDAQxc/ydKDmtnrAz/gQG+AZZ0efK4Vo6+AAAAAElFTkSuQmCC">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="KCAL·LOG">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calorie Counter</title>
+  <meta property="og:title" content="KCAL·LOG — Calorie Counter">
+  <meta property="og:description" content="Track your daily calories, simply and fast.">
+  <meta property="og:image" content="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAKYElEQVR4nO3YsWqbZxiGYasYD50sDAFPGj0UCsFDZ4PHbMagYxGUUgo+hh6CwGjLaPCcwQQKHTxmSikEaergRT2LvMN9XSfwvMNv6+ZbnMStNvvj9A0AfH9fHpaL6Rsm/TB9AADw/QkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEGL6QNWm/1x+gaY8t/Pf0yfMOrHv36dPgHGfHlYjv4GewEAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBosdrsj9NHwJTDbj26f/b7T6P7095++3t0//xuO7oPk7wAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQdDp9AG2H3Xp0//XyYnT/5M9/RueX10+j++9O3o/uQ5kXAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAgharzf44fQRzDrv16P7r5cXo/vL6aXSfWe8+vh/dP7/bju7T5gUAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAICg0+kD6g679ej+6+XF6P7y+ml0/+z+ZnR/2tvj8/QJo6a//6vhv//zu+3oPrO8AABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAELRYbfbH6SMmHXbr0f1/P3we3Z92dn8zfQKD3h6fp08YtX+5Hd2/+vptdP/8bju6X+cFAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAoNPpA5h1dn8zfcKsX7az+5/Ws/vDpr+/t8fn0f3l9dPo/snH97P7jPICAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABA0On0AYfdenT/3w+fR/cZ9mn2+4NJr5cXo/tXw///z++2o/vTvAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABB0On3AtP3L7ej+8vppdP/t8Xl0/+z+ZnSfWdPfH5R5AQCAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIGix2uyP00dMOuzWo/uvlxej+8vrp9H9urP7m9H9t8fn0f26/cvt6P7V12+j++d329H9Oi8AABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAEnU4fUHf19dvo/uvL7ej+tOX10+j+2+Pz6P60ffz7m/77p80LAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQYvVZn+cPoI5h916+oRRr5cX0yekXX39Nn3CqPO77fQJhHkBAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgaLHa7I/TR8CUw249fQKDzu+20yfAGC8AABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAELaYPWG32x+kbAOB7+/KwHP0N9gIAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAEDQYvqAaavN/jh9AwDf35eHZfo30AsAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABB/wOtIYakZAOc0wAAAABJRU5ErkJggg==">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="KCAL·LOG — Calorie Counter">
+  <meta name="twitter:description" content="Track your daily calories, simply and fast.">
+  <meta name="twitter:image" content="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAKYElEQVR4nO3YsWqbZxiGYasYD50sDAFPGj0UCsFDZ4PHbMagYxGUUgo+hh6CwGjLaPCcwQQKHTxmSikEaergRT2LvMN9XSfwvMNv6+ZbnMStNvvj9A0AfH9fHpaL6Rsm/TB9AADw/QkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEGL6QNWm/1x+gaY8t/Pf0yfMOrHv36dPgHGfHlYjv4GewEAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBosdrsj9NHwJTDbj26f/b7T6P7095++3t0//xuO7oPk7wAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQdDp9AG2H3Xp0//XyYnT/5M9/RueX10+j++9O3o/uQ5kXAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAgharzf44fQRzDrv16P7r5cXo/vL6aXSfWe8+vh/dP7/bju7T5gUAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAICg0+kD6g679ej+6+XF6P7y+ml0/+z+ZnR/2tvj8/QJo6a//6vhv//zu+3oPrO8AABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAELRYbfbH6SMmHXbr0f1/P3we3Z92dn8zfQKD3h6fp08YtX+5Hd2/+vptdP/8bju6X+cFAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAoNPpA5h1dn8zfcKsX7az+5/Ws/vDpr+/t8fn0f3l9dPo/snH97P7jPICAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABA0On0AYfdenT/3w+fR/cZ9mn2+4NJr5cXo/tXw///z++2o/vTvAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABB0On3AtP3L7ej+8vppdP/t8Xl0/+z+ZnSfWdPfH5R5AQCAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIGix2uyP00dMOuzWo/uvlxej+8vrp9H9urP7m9H9t8fn0f26/cvt6P7V12+j++d329H9Oi8AABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAEnU4fUHf19dvo/uvL7ej+tOX10+j+2+Pz6P60ffz7m/77p80LAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQYvVZn+cPoI5h916+oRRr5cX0yekXX39Nn3CqPO77fQJhHkBAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgaLHa7I/TR8CUw249fQKDzu+20yfAGC8AABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAELaYPWG32x+kbAOB7+/KwHP0N9gIAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAEDQYvqAaavN/jh9AwDf35eHZfo30AsAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCABAABB/wOtIYakZAOc0wAAAABJRU5ErkJggg==">
+  <link href="file:///C:/Users/Admin/Downloads/index_files/css2" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f0f6ff;
+      --surface: #ffffff;
+      --surface2: #e8f1ff;
+      --border: #bcdcff;
+      --accent: #1f7aef;
+      --accent-dim: #1456b8;
+      --accent-light: #d6ebff;
+      --text: #0f2747;
+      --muted: #6c87ab;
+      --danger: #e8405a;
+      --warn: #f97316;
+      --success: #15a872;
+      --success-light: #d7f5e9;
+      --radius: 16px;
+    }
+
+    html { font-size: 16px; }
+
+    body {
+      background: var(--bg);
+      background-image: radial-gradient(circle at 20% 20%, #e0f0ff 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, #dcebff 0%, transparent 50%);
+      color: var(--text);
+      font-family: 'Sarabun', sans-serif;
+      min-height: 100vh;
+      padding: 24px 24px 80px;
+    }
+
+    /* PAGE SHELL — widens to use notebook-sized screens, caps on ultra-wide */
+    .page {
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+    header {
+      max-width: 1320px;
+      margin: 0 auto 28px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    /* MAIN GRID — left: today's tracker, right: week + history */
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 980px) {
+      .main-grid {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      }
+      .col-today, .col-side { min-width: 0; }
+    }
+
+    .main-grid-single {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* TOP-LEVEL TABS (weight training / cardio / calories intake) */
+    .top-tabs {
+      max-width: 1320px;
+      margin: 0 auto 24px;
+      display: flex;
+      gap: 6px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 6px;
+      box-shadow: 0 2px 12px rgba(31, 122, 239, 0.07);
+    }
+
+    .top-tab-btn {
+      flex: 1;
+      background: transparent;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 11px 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+      white-space: nowrap;
+    }
+
+    .top-tab-btn:hover:not(.active) { background: var(--surface2); color: var(--accent); }
+
+    .top-tab-btn.active {
+      background: linear-gradient(135deg, #1f7aef 0%, #1456b8 100%);
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(31, 122, 239, 0.3);
+    }
+
+    .page-section { display: none; }
+    .page-section.active { display: block; }
+
+    /* MAIN SECTION (ข้อมูลการกิน / ข้อมูลร่างกาย) */
+    .main-section { display: none; }
+    .main-section.active { display: block; }
+
+    @media (max-width: 560px) {
+      .top-tab-btn { font-size: 0.78rem; padding: 10px 4px; gap: 4px; }
+    }
+
+    /* BODY DATA — weeks list (weight & waist) */
+    .body-week-row {
+      display: grid;
+      grid-template-columns: 72px 1fr 1fr;
+      gap: 10px;
+      align-items: center;
+      padding: 10px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .body-week-row:last-child { border-bottom: none; }
+    .body-week-label {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-dim);
+    }
+    .body-week-input {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-family: 'Sarabun', sans-serif;
+      font-size: 0.88rem;
+      color: var(--text);
+      background: var(--surface2);
+    }
+    .body-week-input:focus { outline: none; border-color: var(--accent); background: var(--surface); }
+    @media (max-width: 560px) {
+      .body-week-row { grid-template-columns: 1fr 1fr; grid-template-areas: "label label" "w1 w2"; }
+      .body-week-label { grid-area: label; }
+    }
+
+    /* EXERCISE — dashboard (today's items) */
+    .exercise-day-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .exercise-day-row:last-child { border-bottom: none; }
+    .exercise-day-label {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .exercise-empty {
+      padding: 18px 6px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* EXERCISE — day picker (edit page) */
+    .day-selector {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .day-selector::-webkit-scrollbar { height: 4px; }
+    .day-selector-btn {
+      flex: 0 0 auto;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+    .day-selector-btn:hover:not(.active) { background: var(--surface2); color: var(--accent); }
+    .day-selector-btn.active {
+      background: linear-gradient(135deg, #1f7aef 0%, #1456b8 100%);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    /* EXERCISE — edit page (per-day item management) */
+    .exercise-day-card { margin-bottom: 16px; }
+    .exercise-day-card h2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .exercise-day-count {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface2);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .exercise-item-list { margin: 10px 0 4px; }
+    .exercise-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 4px;
+      border-bottom: 1px solid var(--border);
+    }
+    .exercise-item-row:last-child { border-bottom: none; }
+    .exercise-day-title-input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1.5px dashed var(--border);
+      font-family: 'Mitr', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-dim);
+      padding: 4px 2px 10px;
+      margin-bottom: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .exercise-day-title-input::placeholder { color: var(--muted); font-weight: 600; }
+    .exercise-day-title-input:focus { border-bottom-color: var(--accent); }
+
+    .exercise-item-name {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .exercise-item-min {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+
+    .exercise-day-row { justify-content: space-between; }
+
+    .exercise-day-min {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .exercise-group { margin-bottom: 18px; }
+    .exercise-group:last-child { margin-bottom: 0; }
+
+    .exercise-group-title {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .exercise-type-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 99px;
+      flex-shrink: 0;
+    }
+    .exercise-type-tag.weight { background: #ede9fe; color: #7c3aed; }
+    .exercise-type-tag.cardio { background: #ffedd5; color: #ea580c; }
+
+    .date-badge {
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-light);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 5px 14px;
+      font-weight: 600;
+    }
+
+    /* RING SUMMARY */
+    .summary-card {
+      width: 100%;
+      margin: 0 0 24px;
+      background: linear-gradient(135deg, #f5faff 0%, #e3f0ff 100%);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      box-shadow: 0 4px 20px rgba(31, 122, 239, 0.1);
+    }
+
+    .ring-wrap {
+      flex-shrink: 0;
+      position: relative;
+      width: 110px;
+      height: 110px;
+    }
+
+    .ring-wrap svg {
+      transform: rotate(-90deg);
+      width: 110px;
+      height: 110px;
+    }
+
+    .ring-bg { fill: none; stroke: var(--surface2); stroke-width: 10; }
+    .ring-fill {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 10;
+      stroke-linecap: round;
+      stroke-dasharray: 314;
+      stroke-dashoffset: 314;
+      transition: stroke-dashoffset 0.6s cubic-bezier(.4,0,.2,1), stroke 0.3s;
+      filter: drop-shadow(0 0 6px rgba(31, 122, 239, 0.5));
+    }
+
+    .ring-label {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ring-cal {
+      font-family: 'Mitr', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent);
+    }
+
+    .ring-sub {
+      font-size: 0.65rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .summary-stats {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .stat-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stat-bar-wrap {
+      flex: 1;
+      height: 5px;
+      background: var(--surface2);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .stat-bar {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.5s ease;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      width: 60px;
+      flex-shrink: 0;
+    }
+
+    .stat-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+      width: 52px;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .goal-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .goal-text {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .goal-text span {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .remaining-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 99px;
+      background: var(--success);
+      color: #fff;
+      transition: background 0.3s;
+      letter-spacing: 0.02em;
+    }
+
+    /* GOAL SETTER */
+    .goal-section {
+      width: 100%;
+      margin: 0 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .goal-section label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .goal-section input {
+      flex: 1;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.9rem;
+      padding: 8px 12px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .goal-section input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 122, 239, 0.12); }
+
+    /* WEEKLY CUMULATIVE BALANCE */
+    .balance-card {
+      width: 100%;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 12px rgba(31, 122, 239, 0.06);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .balance-title {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .balance-num {
+      font-family: 'Mitr', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .balance-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .balance-card.balance-under {
+      background: var(--success-light);
+      border-color: var(--success);
+    }
+    .balance-card.balance-under .balance-num { color: var(--success); }
+
+    .balance-card.balance-over {
+      background: #fde8ec;
+      border-color: var(--danger);
+    }
+    .balance-card.balance-over .balance-num { color: var(--danger); }
+
+    .balance-card.balance-even .balance-num { color: var(--accent); }
+
+    /* ADD FOOD */
+    .add-card {
+      width: 100%;
+      margin: 0 0 24px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 2px 12px rgba(31, 122, 239, 0.07);
+    }
+
+    .add-card h2 {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+
+    .input-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .input-row input {
+      background: var(--surface2);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: 'Sarabun', sans-serif;
+      font-size: 0.95rem;
+      padding: 10px 14px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .input-row input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 122, 239, 0.12); }
+    .input-name { flex: 2; }
+    .input-cal { flex: 1; min-width: 80px; }
+
+    .macro-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .macro-row input {
+      flex: 1;
+      background: var(--surface2);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: 'Sarabun', sans-serif;
+      font-size: 0.85rem;
+      padding: 8px 10px;
+      outline: none;
+      text-align: center;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .macro-row input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 122, 239, 0.12); }
+    .macro-row input::placeholder { font-size: 0.78rem; color: var(--muted); }
+
+    .btn-add {
+      width: 100%;
+      background: linear-gradient(135deg, #1f7aef 0%, #1456b8 100%);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 13px;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.1s, box-shadow 0.2s;
+      box-shadow: 0 4px 14px rgba(31, 122, 239, 0.35);
+      letter-spacing: 0.02em;
+    }
+
+    .btn-add:hover { opacity: 0.92; box-shadow: 0 6px 18px rgba(31, 122, 239, 0.45); }
+    .btn-add:active { transform: scale(0.98); }
+
+    /* FOOD TEMPLATES */
+    .btn-tpl-save {
+      width: 100%;
+      background: var(--surface2);
+      color: var(--accent-dim);
+      border: 1.5px dashed var(--accent);
+      border-radius: 12px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 11px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      margin-top: 4px;
+    }
+
+    .btn-tpl-save:hover { background: var(--accent-light); }
+    .btn-tpl-save:active { transform: scale(0.98); }
+
+    .tpl-item {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tpl-info { flex: 1; min-width: 0; }
+
+    .tpl-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--text);
+    }
+
+    .tpl-cal {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .btn-tpl-add {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: opacity 0.2s, transform 0.1s;
+      white-space: nowrap;
+    }
+
+    .btn-tpl-add:hover { opacity: 0.88; }
+    .btn-tpl-add:active { transform: scale(0.95); }
+
+    .btn-tpl-del {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 2px 4px;
+      border-radius: 6px;
+      transition: color 0.2s, background 0.2s;
+      flex-shrink: 0;
+    }
+
+    .btn-tpl-del:hover { color: var(--danger); background: rgba(255,92,92,0.08); }
+
+    .btn-tpl-edit {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 2px 4px;
+      border-radius: 6px;
+      transition: color 0.2s, background 0.2s;
+      flex-shrink: 0;
+    }
+    .btn-tpl-edit:hover { color: var(--accent); background: var(--accent-light); }
+
+    .tpl-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(61,26,40,0.45);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .tpl-modal-overlay.open { display: flex; }
+    .tpl-modal {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 8px 32px rgba(31, 122, 239, 0.18);
+    }
+    .tpl-modal h3 {
+      font-family: 'Mitr', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+    .tpl-modal-row { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+    .tpl-modal-row label { font-size: 0.8rem; color: var(--muted); margin-bottom: 2px; }
+    .tpl-modal-row input {
+      background: var(--surface2);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: 'Sarabun', sans-serif;
+      font-size: 0.95rem;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+    }
+    .tpl-modal-row input:focus { border-color: var(--accent); }
+    .tpl-modal-btns { display: flex; gap: 10px; }
+    .tpl-modal-save {
+      flex: 1;
+      background: linear-gradient(135deg,#1f7aef,#1456b8);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 11px;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .tpl-modal-save:hover { opacity: 0.88; }
+    .tpl-modal-cancel {
+      flex: 1;
+      background: transparent;
+      color: var(--muted);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 11px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .tpl-modal-cancel:hover { background: var(--surface2); }
+
+    /* CATEGORY TABS */
+    /* LOG LIST */
+    .log-section {
+      width: 100%;
+    }
+
+    .log-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .log-title {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .btn-reset {
+      width: 100%;
+      background: transparent;
+      color: var(--danger);
+      border: 1.5px solid var(--danger);
+      border-radius: 12px;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 11px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, transform 0.1s;
+      opacity: 0.85;
+    }
+
+    .btn-reset:hover { background: rgba(232,58,90,0.08); opacity: 1; }
+    .btn-reset:active { transform: scale(0.98); }
+
+    .log-empty {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 40px 0;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    .log-item {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      animation: slideIn 0.25s ease;
+      transition: box-shadow 0.2s;
+    }
+
+    .log-item:hover { box-shadow: 0 3px 12px rgba(31, 122, 239, 0.1); }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(-8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .log-info { flex: 1; min-width: 0; }
+
+    .log-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--text);
+    }
+
+    .log-macro {
+      font-size: 0.72rem;
+      color: var(--muted);
+      background: var(--surface2);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .log-cal-badge {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .btn-del {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 4px;
+      border-radius: 6px;
+      transition: color 0.2s, background 0.2s;
+      flex-shrink: 0;
+    }
+
+    .btn-del:hover { color: var(--danger); background: rgba(255,92,92,0.08); }
+
+    .btn-edit {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 4px;
+      border-radius: 6px;
+      transition: color 0.2s, background 0.2s;
+      flex-shrink: 0;
+    }
+
+    .btn-edit:hover { color: var(--accent); background: rgba(31,122,239,0.08); }
+
+    .log-meta {
+      display: flex;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    /* WEEK TRACKER */
+    .week-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(31, 122, 239, 0.07);
+    }
+
+    .week-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .week-title {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .week-range {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .week-day {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 4px;
+      border-radius: 12px;
+      background: var(--surface2);
+      border: 1.5px solid transparent;
+      position: relative;
+      transition: transform 0.15s, border-color 0.2s;
+    }
+
+    .week-day.is-today { border-color: var(--accent); background: var(--accent-light); }
+
+    .week-day-name {
+      font-size: 0.68rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .week-day-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--border);
+      transition: background 0.2s;
+    }
+
+    .week-day-dot.green { background: var(--success); box-shadow: 0 0 0 3px rgba(31,169,122,0.2); }
+    .week-day-dot.red { background: var(--danger); box-shadow: 0 0 0 3px rgba(232,58,90,0.18); }
+    .week-day-dot.empty { background: var(--border); border: none; }
+
+    .week-day-cal {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.68rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .week-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .week-legend span { display: flex; align-items: center; gap: 5px; }
+
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .dot-green { background: var(--success); }
+    .dot-red { background: var(--danger); }
+    .dot-gray { background: var(--border); }
+
+    /* ACHIEVEMENTS */
+    .achieve-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 2px 12px rgba(31, 122, 239, 0.07);
+    }
+
+    .achieve-header { margin-bottom: 16px; }
+
+    .achieve-title {
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .achieve-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .achieve-stat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      background: linear-gradient(135deg, #f5faff 0%, #e3f0ff 100%);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 6px;
+      text-align: center;
+    }
+
+    .achieve-num {
+      font-family: 'Mitr', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .achieve-label {
+      font-size: 0.66rem;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .achieve-history {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 280px;
+      overflow-y: auto;
+    }
+
+    .ah-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--surface2);
+      border: 1.5px solid var(--border);
+    }
+
+    .ah-flag { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .ah-flag.green { background: var(--success); }
+    .ah-flag.red { background: var(--danger); }
+
+    .ah-date {
+      font-size: 0.8rem;
+      color: var(--text);
+      flex: 1;
+    }
+
+    .ah-cal {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .ah-empty {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding: 20px 0;
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: linear-gradient(135deg, #1f7aef, #1456b8);
+      color: #fff;
+      font-family: 'Mitr', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 11px 22px;
+      border-radius: 99px;
+      opacity: 0;
+      transition: transform 0.3s, opacity 0.3s;
+      box-shadow: 0 6px 20px rgba(31, 122, 239, 0.4);
+      pointer-events: none;
+      z-index: 99;
+    }
+
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    @media (max-width: 400px) {
+      .summary-card { flex-direction: column; align-items: flex-start; }
+      .ring-wrap { align-self: center; }
+      .week-day-cal { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      body { padding: 20px 14px 80px; }
+      .week-grid { grid-template-columns: repeat(7, 1fr); gap: 4px; }
+      .week-day { padding: 8px 2px; }
+      .achieve-stats { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+      .achieve-label { font-size: 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+<header>
+  <div style="display:flex;align-items:center;gap:10px;">
+    <span id="syncIcon" title="Synced" style="font-size:1.1rem;cursor:pointer;" onclick="pushToCloud()">☁️</span>
+    <div class="date-badge" id="dateBadge">Sat 27/6/2026</div>
+  </div>
+</header>
+
+<div class="top-tabs" id="mainTabs">
+  <button class="top-tab-btn active" id="navFoodSection" onclick="switchSection(&#39;food&#39;)">🍽️ ข้อมูลการกิน</button>
+  <button class="top-tab-btn" id="navBodySection" onclick="switchSection(&#39;body&#39;)">🧍 ข้อมูลร่างกาย</button>
+  <button class="top-tab-btn" id="navExerciseSection" onclick="switchSection(&#39;exercise&#39;)">🏋️ การออกกำลังกาย</button>
+</div>
+
+<!-- ========== MAIN SECTION: ข้อมูลการกิน ========== -->
+<div class="main-section active" id="section-food">
+
+<div class="top-tabs">
+  <button class="top-tab-btn active" id="navDashboard" onclick="switchPage(&#39;dashboard&#39;)">📊 Dashboard</button>
+  <button class="top-tab-btn" id="navEat" onclick="switchPage(&#39;eat&#39;)">🍽️ Add food</button>
+  <button class="top-tab-btn" id="navToday" onclick="switchPage(&#39;today&#39;)">📋 Today list</button>
+</div>
+
+<!-- ========== PAGE: Dashboard ========== -->
+<div class="page-section active" id="page-dashboard">
+<div class="main-grid">
+<div class="col-today">
+
+<!-- SUMMARY RING -->
+<div class="summary-card">
+  <div class="ring-wrap">
+    <svg viewBox="0 0 110 110">
+      <circle class="ring-bg" cx="55" cy="55" r="50"></circle>
+      <circle class="ring-fill" id="ringFill" cx="55" cy="55" r="50" style="stroke-dashoffset: 11.775; stroke: var(--accent);"></circle>
+    </svg>
+    <div class="ring-label">
+      <span class="ring-cal" id="totalCal">1540</span>
+      <span class="ring-sub">Total cal</span>
+    </div>
+  </div>
+  <div class="summary-stats">
+    <div class="goal-row">
+      <span class="goal-text">Goal <span id="goalDisplay">1600</span> kcal</span>
+      <span class="remaining-badge" id="remainBadge" style="background: var(--success); color: rgb(255, 255, 255);">60 left</span>
+    </div>
+    <div class="stat-row">
+      <span class="stat-label">Protein</span>
+      <div class="stat-bar-wrap"><div class="stat-bar" id="barP" style="width: 30%; background: rgb(103, 232, 249);"></div></div>
+      <span class="stat-val" id="valP">60 g</span>
+    </div>
+    <div class="stat-row">
+      <span class="stat-label">Carbs</span>
+      <div class="stat-bar-wrap"><div class="stat-bar" id="barC" style="width: 23.3333%; background: rgb(251, 191, 36);"></div></div>
+      <span class="stat-val" id="valC">70 g</span>
+    </div>
+    <div class="stat-row">
+      <span class="stat-label">Fat</span>
+      <div class="stat-bar-wrap"><div class="stat-bar" id="barF" style="width: 16%; background: rgb(139, 92, 246);"></div></div>
+      <span class="stat-val" id="valF">16 g</span>
+    </div>
+  </div>
+</div>
+
+<!-- GOAL INPUT -->
+<div class="goal-section">
+  <label for="goalInput">🎯 Daily goal</label>
+  <input type="number" id="goalInput" value="2000" min="500" max="9999" placeholder="kcal">
+  <span style="font-size:0.85rem;color:var(--muted)">kcal</span>
+</div>
+
+<!-- WEEKLY CUMULATIVE BALANCE -->
+<div class="balance-card" id="balanceCard">
+  <div class="balance-title">📈 Weekly balance</div>
+  <div class="balance-num" id="balanceNum">0</div>
+  <div class="balance-label" id="balanceLabel">kcal — right on goal this week</div>
+</div>
+
+</div><!-- /col-today -->
+
+<div class="col-side">
+
+  <!-- WEEK TRACKER -->
+  <div class="week-card">
+    <div class="week-header">
+      <span class="week-title">This Week</span>
+      <span class="week-range" id="weekRange">22/6 – 28/6</span>
+    </div>
+    <div class="week-grid" id="weekGrid">
+        <div class="week-day " title="2026-06-22">
+          <span class="week-day-name">Mo</span>
+          <span class="week-day-dot empty"></span>
+          <span class="week-day-cal">–</span>
+        </div>
+        <div class="week-day " title="2026-06-23">
+          <span class="week-day-name">Tu</span>
+          <span class="week-day-dot empty"></span>
+          <span class="week-day-cal">–</span>
+        </div>
+        <div class="week-day " title="2026-06-24">
+          <span class="week-day-name">We</span>
+          <span class="week-day-dot red"></span>
+          <span class="week-day-cal">1785</span>
+        </div>
+        <div class="week-day " title="2026-06-25">
+          <span class="week-day-name">Th</span>
+          <span class="week-day-dot green"></span>
+          <span class="week-day-cal">1588</span>
+        </div>
+        <div class="week-day " title="2026-06-26">
+          <span class="week-day-name">Fr</span>
+          <span class="week-day-dot green"></span>
+          <span class="week-day-cal">1511</span>
+        </div>
+        <div class="week-day is-today" title="2026-06-27">
+          <span class="week-day-name">Sa</span>
+          <span class="week-day-dot green"></span>
+          <span class="week-day-cal">1540</span>
+        </div>
+        <div class="week-day " title="2026-06-28">
+          <span class="week-day-name">Su</span>
+          <span class="week-day-dot empty"></span>
+          <span class="week-day-cal"></span>
+        </div></div>
+    <div class="week-legend">
+      <span><i class="dot dot-green"></i> Within goal</span>
+      <span><i class="dot dot-red"></i> Over goal</span>
+      <span><i class="dot dot-gray"></i> No data yet</span>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <div class="achieve-card">
+    <div class="achieve-header">
+      <span class="achieve-title">Achievements</span>
+    </div>
+    <div class="achieve-stats">
+      <div class="achieve-stat">
+        <span class="achieve-num" id="streakNum">3</span>
+        <span class="achieve-label">Day streak 🔥</span>
+      </div>
+      <div class="achieve-stat">
+        <span class="achieve-num" id="successNum">3</span>
+        <span class="achieve-label">Total success days ✅</span>
+      </div>
+      <div class="achieve-stat">
+        <span class="achieve-num" id="rateNum">75%</span>
+        <span class="achieve-label">Success rate</span>
+      </div>
+    </div>
+    <div class="achieve-history" id="achieveHistory">
+        <div class="ah-row">
+          <span class="ah-flag green"></span>
+          <span class="ah-date">Today</span>
+          <span class="ah-cal">1540 / 1600</span>
+        </div>
+        <div class="ah-row">
+          <span class="ah-flag green"></span>
+          <span class="ah-date">Fri 26/6</span>
+          <span class="ah-cal">1511 / 1600</span>
+        </div>
+        <div class="ah-row">
+          <span class="ah-flag green"></span>
+          <span class="ah-date">Thu 25/6</span>
+          <span class="ah-cal">1588 / 1600</span>
+        </div>
+        <div class="ah-row">
+          <span class="ah-flag red"></span>
+          <span class="ah-date">Wed 24/6</span>
+          <span class="ah-cal">1785 / 1600</span>
+        </div></div>
+  </div>
+
+</div><!-- /col-side -->
+</div><!-- /main-grid -->
+</div><!-- /page-dashboard -->
+
+<!-- ========== PAGE: Food log ========== -->
+<div class="page-section" id="page-eat">
+<div class="main-grid-single">
+
+<!-- ADD FOOD -->
+<div class="add-card">
+  <h2>Add Food</h2>
+  <div class="input-row">
+    <input class="input-name" type="text" id="foodName" placeholder="Food name, e.g. fried rice" maxlength="60">
+    <input class="input-cal" type="number" id="foodCal" placeholder="kcal" min="0" max="9999">
+  </div>
+  <div class="macro-row">
+    <input type="number" id="foodProt" placeholder="Protein (g)" min="0" max="999">
+    <input type="number" id="foodCarb" placeholder="Carbs (g)" min="0" max="999">
+    <input type="number" id="foodFat" placeholder="Fat (g)" min="0" max="999">
+  </div>
+  <button class="btn-add" onclick="addFood()">+ Add to list</button>
+</div>
+
+<!-- FOOD TEMPLATES -->
+<div class="add-card" id="templateCard">
+  <h2>⚡ Quick Add</h2>
+  <div id="templateList">
+      <div class="tpl-item">
+        <div class="tpl-info">
+          <div class="tpl-name">Fried rice with chicken breast chili paste</div>
+        </div>
+        <span class="tpl-cal">350 kcal</span>
+        <button class="btn-tpl-add" onclick="addFromTemplate(1782551119507)">+ Add</button>
+        <button class="btn-tpl-edit" onclick="openEditTemplate(1782551119507)" title="Edit">✎</button>
+        <button class="btn-tpl-del" onclick="deleteTemplate(1782551119507)">✕</button>
+      </div>
+    
+      <div class="tpl-item">
+        <div class="tpl-info">
+          <div class="tpl-name">Fried rice with minced chicken chili paste</div>
+        </div>
+        <span class="tpl-cal">400 kcal</span>
+        <button class="btn-tpl-add" onclick="addFromTemplate(1782543524518)">+ Add</button>
+        <button class="btn-tpl-edit" onclick="openEditTemplate(1782543524518)" title="Edit">✎</button>
+        <button class="btn-tpl-del" onclick="deleteTemplate(1782543524518)">✕</button>
+      </div>
+    </div>
+  <button class="btn-tpl-save" onclick="saveAsTemplate()">⚡ Save this as a quick add</button>
+</div>
+
+<!-- EDIT TEMPLATE MODAL -->
+<div class="tpl-modal-overlay" id="tplEditOverlay" onclick="closeTplModal(event)">
+  <div class="tpl-modal">
+    <h3>✎ Edit Quick Add</h3>
+    <div class="tpl-modal-row">
+      <label>Food name</label>
+      <input type="text" id="tplEditName" maxlength="60" placeholder="Food name">
+      <label>Calories (kcal)</label>
+      <input type="number" id="tplEditCal" min="0" max="9999" placeholder="kcal">
+      <label>Protein (g)</label>
+      <input type="number" id="tplEditProt" min="0" max="999" placeholder="0">
+      <label>Carbs (g)</label>
+      <input type="number" id="tplEditCarb" min="0" max="999" placeholder="0">
+      <label>Fat (g)</label>
+      <input type="number" id="tplEditFat" min="0" max="999" placeholder="0">
+    </div>
+    <div class="tpl-modal-btns">
+      <button class="tpl-modal-save" onclick="saveTplEdit()">Save</button>
+      <button class="tpl-modal-cancel" onclick="closeTplModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+</div><!-- /main-grid-single -->
+</div><!-- /page-eat -->
+
+<!-- ========== PAGE: Today list ========== -->
+<div class="page-section" id="page-today">
+<div class="main-grid-single">
+
+<!-- EDIT FOOD MODAL -->
+<div class="tpl-modal-overlay" id="foodEditOverlay" onclick="closeFoodModal(event)">
+  <div class="tpl-modal">
+    <h3>✎ Edit food item</h3>
+    <div class="tpl-modal-row">
+      <label>Food name</label>
+      <input type="text" id="foodEditName" maxlength="60" placeholder="Food name">
+      <label>Calories (kcal)</label>
+      <input type="number" id="foodEditCal" min="0" max="9999" placeholder="kcal">
+      <label>Protein (g)</label>
+      <input type="number" id="foodEditProt" min="0" max="999" placeholder="0">
+      <label>Carbs (g)</label>
+      <input type="number" id="foodEditCarb" min="0" max="999" placeholder="0">
+      <label>Fat (g)</label>
+      <input type="number" id="foodEditFat" min="0" max="999" placeholder="0">
+    </div>
+    <div class="tpl-modal-btns">
+      <button class="tpl-modal-save" onclick="saveFoodEdit()">Save</button>
+      <button class="tpl-modal-cancel" onclick="closeFoodModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- RESET BUTTON -->
+<div style="margin:0 0 16px;">
+  <button class="btn-reset" onclick="resetFoods()">🔄 Reset today's food list</button>
+</div>
+
+<!-- LOG -->
+<div class="log-section">
+  <div class="log-header">
+    <span class="log-title">Today's list</span>
+    <span id="foodCount" style="font-size:0.78rem;color:var(--muted)">4 items</span>
+  </div>
+  <div id="logList">
+      <div class="log-item">
+        <div class="log-info">
+          <div class="log-name">Dinner</div>
+          <div class="log-meta">
+            
+            
+            
+          </div>
+        </div>
+        <span class="log-cal-badge">500</span>
+        <button class="btn-del" onclick="deleteFood(1782551152830)">✕</button>
+      </div>
+    
+      <div class="log-item">
+        <div class="log-info">
+          <div class="log-name">Boiled peanuts and rambutan</div>
+          <div class="log-meta">
+            
+            
+            
+          </div>
+        </div>
+        <span class="log-cal-badge">300</span>
+        <button class="btn-del" onclick="deleteFood(1782550927123)">✕</button>
+      </div>
+    
+      <div class="log-item">
+        <div class="log-info">
+          <div class="log-name">Fried rice with minced chicken chili paste</div>
+          <div class="log-meta">
+            <span class="log-macro" style="color:#67e8f9">P 30g</span>
+            <span class="log-macro" style="color:#fbbf24">C 35g</span>
+            <span class="log-macro" style="color:#8b5cf6">F 8g</span>
+          </div>
+        </div>
+        <span class="log-cal-badge">370</span>
+        <button class="btn-del" onclick="deleteFood(1782550902094)">✕</button>
+      </div>
+    
+      <div class="log-item">
+        <div class="log-info">
+          <div class="log-name">Fried rice with minced chicken chili paste</div>
+          <div class="log-meta">
+            <span class="log-macro" style="color:#67e8f9">P 30g</span>
+            <span class="log-macro" style="color:#fbbf24">C 35g</span>
+            <span class="log-macro" style="color:#8b5cf6">F 8g</span>
+          </div>
+        </div>
+        <span class="log-cal-badge">370</span>
+        <button class="btn-del" onclick="deleteFood(1782550894513)">✕</button>
+      </div>
+    </div>
+</div>
+
+</div><!-- /main-grid-single -->
+</div><!-- /page-today -->
+
+</div><!-- /section-food -->
+
+<!-- ========== MAIN SECTION: ข้อมูลร่างกาย ========== -->
+<div class="main-section" id="section-body">
+
+<!-- ========== PAGE: Body data ========== -->
+<div class="page-section active" id="page-body">
+<div class="main-grid-single">
+
+<!-- WEEKS SETUP -->
+<div class="add-card">
+  <h2>🧍 ข้อมูลร่างกาย</h2>
+  <div class="goal-section">
+    <label for="bodyWeeksInput">จำนวนสัปดาห์ (weeks)</label>
+    <input type="number" id="bodyWeeksInput" min="1" max="104" placeholder="เช่น 20">
+    <button class="btn-add" style="width:auto;padding:11px 18px;margin:0;" onclick="generateBodyWeeks()">สร้างรายการ</button>
+  </div>
+</div>
+
+<!-- WEEKS LIST -->
+<div class="log-section" id="bodyWeeksCard" style="display:none;">
+  <div class="log-header">
+    <span class="log-title">น้ำหนัก & รอบเอวส่วนล่าง รายสัปดาห์</span>
+  </div>
+  <div id="bodyWeeksList"></div>
+</div>
+
+</div><!-- /main-grid-single -->
+</div><!-- /page-body -->
+
+</div><!-- /section-body -->
+
+<!-- ========== MAIN SECTION: การออกกำลังกาย ========== -->
+<div class="main-section" id="section-exercise">
+
+<div class="top-tabs">
+  <button class="top-tab-btn active" id="navExerciseDashboard" onclick="switchExercisePage(&#39;dashboard&#39;)">📅 Dashboard</button>
+  <button class="top-tab-btn" id="navExerciseEdit" onclick="switchExercisePage(&#39;edit&#39;)">✏️ Edit รายการ</button>
+</div>
+
+<!-- ========== PAGE: Exercise Dashboard ========== -->
+<div class="page-section active" id="page-exercise-dashboard">
+<div class="main-grid-single">
+
+<div class="log-section">
+  <div class="log-header">
+    <span class="log-title" id="exerciseTodayTitle">วันนี้ต้องทำอะไรบ้าง</span>
+  </div>
+  <div id="exerciseTodayList"></div>
+</div>
+
+</div><!-- /main-grid-single -->
+</div><!-- /page-exercise-dashboard -->
+
+<!-- ========== PAGE: Exercise Edit ========== -->
+<div class="page-section" id="page-exercise-edit">
+<div class="main-grid-single">
+
+<div class="day-selector" id="exerciseDaySelector"></div>
+<div id="exerciseEditDayContent"></div>
+
+</div><!-- /main-grid-single -->
+</div><!-- /page-exercise-edit -->
+
+</div><!-- /section-exercise -->
+</div><!-- /page -->
+
+<div class="toast" id="toast">⚡ Saved "Fried rice with chicken breast chili paste" as a quick add</div>
+
+<script>
+  // =====================================================================
+  // SYNC ENGINE — Cloudflare Workers KV
+  // =====================================================================
+  const SYNC_URL = 'https://kcal-sync.jirawich394.workers.dev';
+  const SYNC_SECRET = 'kcal1234';
+  const SYNC_KEYS = ['kcalDays','kcalGoal','foodTemplates','bodyWeeksCount','bodyWeekData','exercisePlanData','exerciseWeightLabels'];
+  const LAST_MOD_KEY = 'kcalLastModified';
+  let syncTimer = null;
+  let syncStatus = 'idle'; // idle | syncing | ok | error
+  let isPulling = false; // guards against a push firing mid-pull and re-uploading half-applied data
+
+  function setSyncIcon(status) {
+    const el = document.getElementById('syncIcon');
+    if (!el) return;
+    if (status === 'syncing') { el.textContent = '🔄'; el.title = 'Syncing...'; }
+    else if (status === 'ok')  { el.textContent = '☁️'; el.title = 'Synced'; }
+    else if (status === 'error') { el.textContent = '⚠️'; el.title = 'Sync failed (data still saved in localStorage)'; }
+    else { el.textContent = '☁️'; el.title = 'Sync'; }
+  }
+
+  // Bump the local "last modified" stamp every time data actually changes.
+  // This is what lets pullFromCloud tell a fresh local edit apart from stale cloud data.
+  function touchLastModified() {
+    localStorage.setItem(LAST_MOD_KEY, String(Date.now()));
+  }
+
+  async function pushToCloud() {
+    if (isPulling) return; // don't push while a pull is still being applied
+    setSyncIcon('syncing');
+    try {
+      // Collect all localStorage keys that belong to this app
+      const allKeys = [];
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k.startsWith('kcalLog:') || SYNC_KEYS.includes(k) || k === 'kcalMigrated' || k === 'activeTab' || k === 'activeSection' || k === 'activeExerciseTab' || k === LAST_MOD_KEY) {
+          allKeys.push(k);
+        }
+      }
+      const payload = {};
+      allKeys.forEach(k => { payload[k] = localStorage.getItem(k); });
+
+      // Merge with whatever is currently on the cloud first, so a device that
+      // hasn't pulled every historical day (e.g. a fresh browser, or one that
+      // only has "this week") never overwrites/erases older weeks that only
+      // exist on the server. Local edits always win for keys present locally;
+      // any cloud-only keys (older kcalLog:* days, older kcalDays entries) are
+      // preserved by folding them into the payload before we PUT it back.
+      try {
+        const cloudRes = await fetch(`${SYNC_URL}/all`, { headers: { 'X-Secret': SYNC_SECRET } });
+        if (cloudRes.ok) {
+          const cloudPayload = await cloudRes.json();
+          if (cloudPayload && typeof cloudPayload === 'object') {
+            mergeCloudIntoPayload(payload, cloudPayload);
+          }
+        }
+      } catch (e) {
+        // If we can't read the cloud copy, fall back to pushing local-only data
+        // rather than blocking the save entirely.
+        console.warn('Could not fetch cloud copy before push, pushing local data only', e);
+      }
+
+      const res = await fetch(`${SYNC_URL}/all`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json', 'X-Secret': SYNC_SECRET },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error(res.status);
+      setSyncIcon('ok');
+    } catch(e) {
+      setSyncIcon('error');
+      console.warn('Sync push failed', e);
+    }
+  }
+
+  // Folds any cloud-only data into the outgoing payload without ever discarding
+  // history: per-day food logs (kcalLog:YYYY-MM-DD) are kept if the local
+  // device hasn't touched that exact day, and the kcalDays index becomes the
+  // union of both copies instead of whichever device happens to push last.
+  function mergeCloudIntoPayload(payload, cloudPayload) {
+    Object.keys(cloudPayload).forEach(k => {
+      if (k === 'kcalDays') return; // handled specially below
+      if (!(k in payload) && cloudPayload[k] !== null && cloudPayload[k] !== undefined) {
+        payload[k] = cloudPayload[k];
+      }
+    });
+
+    let localDays = [];
+    let cloudDays = [];
+    try { localDays = JSON.parse(payload.kcalDays || '[]'); } catch(e) {}
+    try { cloudDays = JSON.parse(cloudPayload.kcalDays || '[]'); } catch(e) {}
+    const mergedDays = Array.from(new Set([...localDays, ...cloudDays])).sort();
+    payload.kcalDays = JSON.stringify(mergedDays);
+  }
+
+  // Returns true if local state actually changed and a re-render is needed.
+  async function pullFromCloud() {
+    setSyncIcon('syncing');
+    try {
+      const res = await fetch(`${SYNC_URL}/all`, {
+        headers: { 'X-Secret': SYNC_SECRET }
+      });
+      if (!res.ok) throw new Error(res.status);
+      const payload = await res.json();
+
+      if (payload && typeof payload === 'object' && Object.keys(payload).length > 0) {
+        const cloudStamp = parseInt(payload[LAST_MOD_KEY] || '0', 10);
+        const localStamp = parseInt(localStorage.getItem(LAST_MOD_KEY) || '0', 10);
+
+        // Always fold the cloud's kcalDays index and any per-day logs we don't
+        // have locally into localStorage, even if our local copy is "newer"
+        // overall. This keeps older weeks logged from another device from
+        // ever disappearing just because this device made a more recent edit
+        // to today's entry.
+        mergeCloudHistoryIntoLocal(payload);
+
+        // If our local copy is newer than (or equal to) the cloud's for the
+        // "live" fields (goal, today's edits, templates), keep those as-is —
+        // applying the full cloud payload now would overwrite unsynced edits.
+        if (localStamp > cloudStamp) {
+          setSyncIcon('ok');
+          return true; // history may have changed above, so still re-render
+        }
+
+        isPulling = true;
+        Object.entries(payload).forEach(([k, v]) => {
+          if (v !== null && v !== undefined) localStorage.setItem(k, v);
+        });
+        isPulling = false;
+      }
+      setSyncIcon('ok');
+      return true;
+    } catch(e) {
+      isPulling = false;
+      setSyncIcon('error');
+      console.warn('Sync pull failed', e);
+      return false;
+    }
+  }
+
+  // Merges the cloud's day index and any per-day logs missing locally into
+  // localStorage, without touching "live" fields like today's log or goal.
+  // This is what prevents older weeks from vanishing when switching devices
+  // or starting a new week.
+  function mergeCloudHistoryIntoLocal(payload) {
+    let localDays = [];
+    let cloudDays = [];
+    try { localDays = JSON.parse(localStorage.getItem('kcalDays') || '[]'); } catch(e) {}
+    try { cloudDays = JSON.parse(payload.kcalDays || '[]'); } catch(e) {}
+    const mergedDays = Array.from(new Set([...localDays, ...cloudDays])).sort();
+    localStorage.setItem('kcalDays', JSON.stringify(mergedDays));
+
+    // Pull in any per-day log the cloud has that we don't have locally yet
+    // (e.g. a day that was only ever logged on another device).
+    Object.keys(payload).forEach(k => {
+      if (k.startsWith('kcalLog:') && localStorage.getItem(k) === null) {
+        localStorage.setItem(k, payload[k]);
+      }
+    });
+  }
+
+  // Debounced push — waits a short moment after the last change before pushing,
+  // so rapid edits (e.g. typing) don't fire a request per keystroke.
+  function schedulePush() {
+    touchLastModified();
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(pushToCloud, 600);
+  }
+
+  // Push immediately (skipping the debounce) — used when the page is about to
+  // lose focus/visibility, so an edit isn't left stranded in the 600ms window.
+  function flushPushNow() {
+    clearTimeout(syncTimer);
+    pushToCloud();
+  }
+
+  // ---------- Date helpers ----------
+  const dayNames = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const dayShort = ['Su','Mo','Tu','We','Th','Fr','Sa'];
+
+  function toKey(d) {
+    const y = d.getFullYear(), m = String(d.getMonth()+1).padStart(2,'0'), day = String(d.getDate()).padStart(2,'0');
+    return `${y}-${m}-${day}`;
+  }
+  function todayKey() { return toKey(new Date()); }
+
+  // Monday-start week containing `d`
+  function startOfWeek(d) {
+    const date = new Date(d);
+    const dow = date.getDay(); // 0=Sun..6=Sat
+    const diff = (dow === 0 ? -6 : 1 - dow); // shift to Monday
+    date.setDate(date.getDate() + diff);
+    date.setHours(0,0,0,0);
+    return date;
+  }
+
+  // ---------- State ----------
+  let goal = parseInt(localStorage.getItem('kcalGoal') || '2000');
+  const today = new Date();
+  const TODAY_KEY = todayKey();
+
+  // dayIndex: { 'YYYY-MM-DD': [food,...] }, lazily loaded per key
+  function loadDay(key) {
+    return JSON.parse(localStorage.getItem('kcalLog:' + key) || '[]');
+  }
+  function saveDay(key, list) {
+    localStorage.setItem('kcalLog:' + key, JSON.stringify(list));
+    // maintain index of all days that ever had entries
+    let idx = JSON.parse(localStorage.getItem('kcalDays') || '[]');
+    if (!idx.includes(key)) { idx.push(key); localStorage.setItem('kcalDays', JSON.stringify(idx)); }
+    schedulePush();
+  }
+
+  // Achievements now only track the current Mon–Sun week, so once a new week
+  // starts we drop the previous week's logged days entirely (both the
+  // kcalLog:* entries and their kcalDays index keys) instead of letting them
+  // pile up forever. This runs once on load.
+  function pruneOldWeeks() {
+    const monday = startOfWeek(today);
+    const mondayKey = toKey(monday);
+    let idx = JSON.parse(localStorage.getItem('kcalDays') || '[]');
+    const keep = [];
+    let changed = false;
+    idx.forEach(key => {
+      if (key >= mondayKey) {
+        keep.push(key);
+      } else {
+        localStorage.removeItem('kcalLog:' + key);
+        changed = true;
+      }
+    });
+    if (changed) {
+      localStorage.setItem('kcalDays', JSON.stringify(keep));
+      schedulePush();
+    }
+  }
+
+  // One-time migration from old single-list storage (pre-history version)
+  (function migrateOldData() {
+    const legacy = localStorage.getItem('kcalLog');
+    if (legacy && !localStorage.getItem('kcalLog:' + TODAY_KEY) && !localStorage.getItem('kcalMigrated')) {
+      try {
+        const items = JSON.parse(legacy);
+        if (Array.isArray(items) && items.length) saveDay(TODAY_KEY, items);
+      } catch(e) {}
+      localStorage.setItem('kcalMigrated', '1');
+    }
+  })();
+
+  let foods = loadDay(TODAY_KEY);
+
+  document.getElementById('goalInput').value = goal;
+  document.getElementById('dateBadge').textContent =
+    `${dayNames[today.getDay()]} ${today.getDate()}/${today.getMonth()+1}/${today.getFullYear()}`;
+
+  document.getElementById('goalInput').addEventListener('input', function() {
+    goal = parseInt(this.value) || 2000;
+    localStorage.setItem('kcalGoal', goal);
+    render();
+    schedulePush();
+  });
+
+  function addFood() {
+    const name = document.getElementById('foodName').value.trim();
+    const cal = parseFloat(document.getElementById('foodCal').value);
+    const prot = parseFloat(document.getElementById('foodProt').value) || 0;
+    const carb = parseFloat(document.getElementById('foodCarb').value) || 0;
+    const fat = parseFloat(document.getElementById('foodFat').value) || 0;
+
+    if (!name) { showToast('⚠️ Please enter a food name'); return; }
+    if (!cal || cal <= 0) { showToast('⚠️ Please enter calories'); return; }
+
+    foods.push({ id: Date.now(), name, cal, prot, carb, fat });
+
+    saveDay(TODAY_KEY, foods);
+
+    document.getElementById('foodName').value = '';
+    document.getElementById('foodCal').value = '';
+    document.getElementById('foodProt').value = '';
+    document.getElementById('foodCarb').value = '';
+    document.getElementById('foodFat').value = '';
+
+    render();
+    showToast(`✅ Added "${name}"`);
+  }
+
+  function deleteFood(id) {
+    foods = foods.filter(f => f.id !== id);
+    saveDay(TODAY_KEY, foods);
+    render();
+  }
+
+  let foodEditId = null;
+  function openEditFood(id) {
+    const f = foods.find(f => f.id === id);
+    if (!f) return;
+    foodEditId = id;
+    document.getElementById("foodEditName").value = f.name;
+    document.getElementById("foodEditCal").value = f.cal;
+    document.getElementById("foodEditProt").value = f.prot || 0;
+    document.getElementById("foodEditCarb").value = f.carb || 0;
+    document.getElementById("foodEditFat").value = f.fat || 0;
+    document.getElementById("foodEditOverlay").classList.add("open");
+  }
+  function closeFoodModal(e) {
+    if (e && e.target !== document.getElementById("foodEditOverlay")) return;
+    document.getElementById("foodEditOverlay").classList.remove("open");
+    foodEditId = null;
+  }
+  function saveFoodEdit() {
+    if (!foodEditId) return;
+    const f = foods.find(f => f.id === foodEditId);
+    if (!f) return;
+    const name = document.getElementById("foodEditName").value.trim();
+    const cal = parseFloat(document.getElementById("foodEditCal").value);
+    const prot = parseFloat(document.getElementById("foodEditProt").value) || 0;
+    const carb = parseFloat(document.getElementById("foodEditCarb").value) || 0;
+    const fat = parseFloat(document.getElementById("foodEditFat").value) || 0;
+    if (!name) { showToast("⚠️ Please enter a food name"); return; }
+    if (!cal || cal <= 0) { showToast("⚠️ Please enter calories"); return; }
+    f.name = name; f.cal = cal; f.prot = prot; f.carb = carb; f.fat = fat;
+    saveDay(TODAY_KEY, foods);
+    render();
+    document.getElementById("foodEditOverlay").classList.remove("open");
+    foodEditId = null;
+    showToast("✅ Food item updated");
+  }
+
+  function resetFoods() {
+    if (foods.length === 0) { showToast('No food items to reset'); return; }
+    if (!confirm(`Reset all ${foods.length} food items?\n\n✅ Goal of ${goal} kcal will be kept`)) return;
+    foods = [];
+    saveDay(TODAY_KEY, foods);
+    render();
+    showToast('🔄 List reset. Goal is still kept');
+  }
+
+  // ---------- Food templates (frequently eaten menu) ----------
+  function loadTemplates() {
+    return JSON.parse(localStorage.getItem('foodTemplates') || '[]');
+  }
+  function saveTemplates(list) {
+    localStorage.setItem('foodTemplates', JSON.stringify(list));
+    schedulePush();
+  }
+  let templates = loadTemplates();
+
+  function saveAsTemplate() {
+    const name = document.getElementById('foodName').value.trim();
+    const cal = parseFloat(document.getElementById('foodCal').value);
+    const prot = parseFloat(document.getElementById('foodProt').value) || 0;
+    const carb = parseFloat(document.getElementById('foodCarb').value) || 0;
+    const fat = parseFloat(document.getElementById('foodFat').value) || 0;
+
+    if (!name) { showToast('⚠️ Please enter a food name before saving'); return; }
+    if (!cal || cal <= 0) { showToast('⚠️ Please enter calories before saving'); return; }
+
+    const existing = templates.find(t => t.name.toLowerCase() === name.toLowerCase());
+    if (existing) {
+      existing.cal = cal; existing.prot = prot; existing.carb = carb; existing.fat = fat;
+      showToast(`⚡ Updated "${name}"`);
+    } else {
+      templates.push({ id: Date.now(), name, cal, prot, carb, fat });
+      showToast(`⚡ Saved "${name}" as a quick add`);
+    }
+    saveTemplates(templates);
+    renderTemplates();
+  }
+
+  function addFromTemplate(id) {
+    const t = templates.find(t => t.id === id);
+    if (!t) return;
+    foods.push({ id: Date.now(), name: t.name, cal: t.cal, prot: t.prot, carb: t.carb, fat: t.fat });
+    saveDay(TODAY_KEY, foods);
+    render();
+    showToast(`✅ Added "${t.name}"`);
+  }
+
+  function deleteTemplate(id) {
+    const t = templates.find(t => t.id === id);
+    templates = templates.filter(t => t.id !== id);
+    saveTemplates(templates);
+    renderTemplates();
+    if (t) showToast(`🗑️ Deleted "${t.name}"`);
+  }
+
+  let tplEditId = null;
+  function openEditTemplate(id) {
+    const t = templates.find(t => t.id === id);
+    if (!t) return;
+    tplEditId = id;
+    document.getElementById("tplEditName").value = t.name;
+    document.getElementById("tplEditCal").value = t.cal;
+    document.getElementById("tplEditProt").value = t.prot || 0;
+    document.getElementById("tplEditCarb").value = t.carb || 0;
+    document.getElementById("tplEditFat").value = t.fat || 0;
+    document.getElementById("tplEditOverlay").classList.add("open");
+  }
+  function closeTplModal(e) {
+    if (e && e.target !== document.getElementById("tplEditOverlay")) return;
+    document.getElementById("tplEditOverlay").classList.remove("open");
+    tplEditId = null;
+  }
+  function saveTplEdit() {
+    if (!tplEditId) return;
+    const t = templates.find(t => t.id === tplEditId);
+    if (!t) return;
+    const name = document.getElementById("tplEditName").value.trim();
+    const cal = parseFloat(document.getElementById("tplEditCal").value);
+    const prot = parseFloat(document.getElementById("tplEditProt").value) || 0;
+    const carb = parseFloat(document.getElementById("tplEditCarb").value) || 0;
+    const fat = parseFloat(document.getElementById("tplEditFat").value) || 0;
+    if (!name) { showToast("⚠️ Please enter a food name"); return; }
+    if (!cal || cal <= 0) { showToast("⚠️ Please enter calories"); return; }
+    t.name = name; t.cal = cal; t.prot = prot; t.carb = carb; t.fat = fat;
+    saveTemplates(templates);
+    renderTemplates();
+    document.getElementById("tplEditOverlay").classList.remove("open");
+    tplEditId = null;
+    showToast("✅ Quick add updated");
+  }
+
+  function renderTemplates() {
+    const container = document.getElementById('templateList');
+    if (!container) return;
+    if (templates.length === 0) {
+      container.innerHTML = '<div class="log-empty" style="padding:24px 0;">No quick adds yet<br>Tap the button below to save this menu for reuse ⚡</div>';
+      return;
+    }
+    container.innerHTML = [...templates].reverse().map(t => `
+      <div class="tpl-item">
+        <div class="tpl-info">
+          <div class="tpl-name">${escHtml(t.name)}</div>
+        </div>
+        <span class="tpl-cal">${Math.round(t.cal)} kcal</span>
+        <button class="btn-tpl-add" onclick="addFromTemplate(${t.id})">+ Add</button>
+        <button class="btn-tpl-edit" onclick="openEditTemplate(${t.id})" title="Edit">✎</button>
+        <button class="btn-tpl-del" onclick="deleteTemplate(${t.id})">✕</button>
+      </div>
+    `).join('');
+  }
+
+  function render() {
+    const totalCal = foods.reduce((s, f) => s + f.cal, 0);
+    const totalP = foods.reduce((s, f) => s + f.prot, 0);
+    const totalC = foods.reduce((s, f) => s + f.carb, 0);
+    const totalF = foods.reduce((s, f) => s + f.fat, 0);
+
+    document.getElementById('totalCal').textContent = Math.round(totalCal);
+    document.getElementById('goalDisplay').textContent = goal;
+
+    const remain = goal - totalCal;
+    const badge = document.getElementById('remainBadge');
+    if (remain < 0) {
+      badge.textContent = `${Math.abs(Math.round(remain))} over`;
+      badge.style.background = '#e83a5a';
+      badge.style.color = '#fff';
+    } else {
+      badge.textContent = `${Math.round(remain)} left`;
+      badge.style.background = 'var(--success)';
+      badge.style.color = '#fff';
+    }
+
+    // Ring
+    const pct = Math.min(totalCal / goal, 1);
+    const dashOffset = 314 - (314 * pct);
+    const ring = document.getElementById('ringFill');
+    ring.style.strokeDashoffset = dashOffset;
+    ring.style.stroke = pct >= 1 ? '#e83a5a' : 'var(--accent)';
+
+    // Macro bars
+    const maxP = 200, maxC = 300, maxFat = 100;
+    document.getElementById('barP').style.width = Math.min(totalP / maxP * 100, 100) + '%';
+    document.getElementById('barC').style.width = Math.min(totalC / maxC * 100, 100) + '%';
+    document.getElementById('barF').style.width = Math.min(totalF / maxFat * 100, 100) + '%';
+    document.getElementById('valP').textContent = Math.round(totalP) + ' g';
+    document.getElementById('valC').textContent = Math.round(totalC) + ' g';
+    document.getElementById('valF').textContent = Math.round(totalF) + ' g';
+
+    const countEl = document.getElementById('foodCount');
+    if (countEl) countEl.textContent = foods.length > 0 ? `${foods.length} items` : '';
+
+    renderList();
+    renderWeek();
+    renderAchievements();
+  }
+
+  function renderList() {
+    const container = document.getElementById('logList');
+    if (!container) return;
+
+    if (foods.length === 0) {
+      container.innerHTML = '<div class="log-empty">No items yet<br>Add the food you ate today 🍽️</div>';
+      return;
+    }
+
+    const src = [...foods].reverse();
+
+    container.innerHTML = src.map(f => `
+      <div class="log-item">
+        <div class="log-info">
+          <div class="log-name">${escHtml(f.name)}</div>
+          <div class="log-meta">
+            ${f.prot ? `<span class="log-macro" style="color:#67e8f9">P ${f.prot}g</span>` : ''}
+            ${f.carb ? `<span class="log-macro" style="color:#fbbf24">C ${f.carb}g</span>` : ''}
+            ${f.fat ? `<span class="log-macro" style="color:#8b5cf6">F ${f.fat}g</span>` : ''}
+          </div>
+        </div>
+        <span class="log-cal-badge">${Math.round(f.cal)}</span>
+        <button class="btn-edit" onclick="openEditFood(${f.id})" title="Edit">✎</button>
+        <button class="btn-del" onclick="deleteFood(${f.id})">✕</button>
+      </div>
+    `).join('');
+  }
+
+  // ---------- Week tracker (Mon–Sun, red/green vs goal) ----------
+  function dayTotal(key) {
+    if (key === TODAY_KEY) return foods.reduce((s, f) => s + f.cal, 0);
+    const list = loadDay(key);
+    return list.reduce((s, f) => s + f.cal, 0);
+  }
+  function dayHasData(key) {
+    if (key === TODAY_KEY) return foods.length > 0;
+    return loadDay(key).length > 0;
+  }
+
+  function renderWeek() {
+    const grid = document.getElementById('weekGrid');
+    const monday = startOfWeek(today);
+    const sunday = new Date(monday); sunday.setDate(monday.getDate() + 6);
+
+    document.getElementById('weekRange').textContent =
+      `${monday.getDate()}/${monday.getMonth()+1} – ${sunday.getDate()}/${sunday.getMonth()+1}`;
+
+    let html = '';
+    let cumulative = 0; // sum of (goal - total) for each logged day so far this week
+    for (let i = 0; i < 7; i++) {
+      const d = new Date(monday); d.setDate(monday.getDate() + i);
+      const key = toKey(d);
+      const isToday = key === TODAY_KEY;
+      const isFuture = d > today && !isToday;
+      const hasData = dayHasData(key);
+      const total = dayTotal(key);
+
+      let dotClass = 'empty';
+      let calLabel = '';
+      if (hasData) {
+        dotClass = total <= goal ? 'green' : 'red';
+        calLabel = Math.round(total);
+        cumulative += (goal - total);
+      } else if (!isFuture) {
+        calLabel = '–';
+      }
+
+      html += `
+        <div class="week-day ${isToday ? 'is-today' : ''}" title="${key}">
+          <span class="week-day-name">${dayShort[d.getDay()]}</span>
+          <span class="week-day-dot ${dotClass}"></span>
+          <span class="week-day-cal">${isFuture ? '' : calLabel}</span>
+        </div>`;
+    }
+    grid.innerHTML = html;
+    renderWeeklyBalance(cumulative);
+  }
+
+  // ---------- Weekly cumulative balance (resets with "This Week") ----------
+  function renderWeeklyBalance(cumulative) {
+    const numEl = document.getElementById('balanceNum');
+    const labelEl = document.getElementById('balanceLabel');
+    const cardEl = document.getElementById('balanceCard');
+    if (!numEl || !labelEl || !cardEl) return;
+
+    const rounded = Math.round(cumulative);
+    cardEl.classList.remove('balance-under', 'balance-over', 'balance-even');
+
+    if (rounded > 0) {
+      numEl.textContent = `−${rounded}`;
+      labelEl.textContent = 'kcal under goal this week';
+      cardEl.classList.add('balance-under');
+    } else if (rounded < 0) {
+      numEl.textContent = `+${Math.abs(rounded)}`;
+      labelEl.textContent = 'kcal over goal this week';
+      cardEl.classList.add('balance-over');
+    } else {
+      numEl.textContent = '0';
+      labelEl.textContent = 'kcal — right on goal this week';
+      cardEl.classList.add('balance-even');
+    }
+  }
+
+  // ---------- Achievements (current Mon–Sun week only, resets each new week) ----------
+  function renderAchievements() {
+    const idx = JSON.parse(localStorage.getItem('kcalDays') || '[]');
+
+    // Only consider days that fall within this week (Monday–Sunday).
+    const monday = startOfWeek(today);
+    const sunday = new Date(monday); sunday.setDate(monday.getDate() + 6);
+    const mondayKey = toKey(monday);
+    const sundayKey = toKey(sunday);
+    const allKeys = Array.from(new Set([...idx]))
+      .filter(key => key >= mondayKey && key <= sundayKey)
+      .sort(); // chronological
+
+    // Build summary per day: { key, total, success }
+    const summaries = allKeys.map(key => {
+      const total = dayTotal(key);
+      return { key, total, success: total > 0 && total <= goal };
+    }).filter(s => s.total > 0); // only count days with actual logged food
+
+    const successDays = summaries.filter(s => s.success).length;
+    const totalDays = summaries.length;
+    const rate = totalDays > 0 ? Math.round((successDays / totalDays) * 100) : 0;
+
+    // Current streak: count back from most recent logged day this week, consecutive successes
+    let streak = 0;
+    const byKeyDesc = [...summaries].sort((a,b) => b.key.localeCompare(a.key));
+    for (const s of byKeyDesc) {
+      if (s.success) streak++;
+      else break;
+    }
+
+    document.getElementById('streakNum').textContent = streak;
+    document.getElementById('successNum').textContent = successDays;
+    document.getElementById('rateNum').textContent = rate + '%';
+
+    const histContainer = document.getElementById('achieveHistory');
+    if (summaries.length === 0) {
+      histContainer.innerHTML = '<div class="ah-empty">No data yet this week. Start logging today 📅</div>';
+      return;
+    }
+
+    const recent = [...summaries].sort((a,b) => b.key.localeCompare(a.key));
+    histContainer.innerHTML = recent.map(s => {
+      const d = new Date(s.key + 'T00:00:00');
+      const label = s.key === TODAY_KEY
+        ? 'Today'
+        : `${dayNames[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}`;
+      return `
+        <div class="ah-row">
+          <span class="ah-flag ${s.success ? 'green' : 'red'}"></span>
+          <span class="ah-date">${label}</span>
+          <span class="ah-cal">${Math.round(s.total)} / ${goal}</span>
+        </div>`;
+    }).join('');
+  }
+
+  function escHtml(s) {
+    return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  // =====================================================================
+  // Switch main tab (Calories intake)
+  // =====================================================================
+  function switchPage(page) {
+    document.querySelectorAll('#section-food .page-section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('#section-food .top-tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('page-' + page).classList.add('active');
+    document.getElementById('nav' + page.charAt(0).toUpperCase() + page.slice(1)).classList.add('active');
+    localStorage.setItem('activeTab', page);
+  }
+
+  // =====================================================================
+  // Switch top-level section (ข้อมูลการกิน / ข้อมูลร่างกาย)
+  // =====================================================================
+  function switchSection(section) {
+    document.querySelectorAll('.main-section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('#mainTabs .top-tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('section-' + section).classList.add('active');
+    document.getElementById('nav' + section.charAt(0).toUpperCase() + section.slice(1) + 'Section').classList.add('active');
+    localStorage.setItem('activeSection', section);
+  }
+
+  // =====================================================================
+  // Body data — weight & lower waist circumference per week
+  // =====================================================================
+  const BODY_WEEKS_KEY = 'bodyWeeksCount';
+  const BODY_DATA_KEY = 'bodyWeekData';
+
+  function loadBodyWeeksCount() {
+    return parseInt(localStorage.getItem(BODY_WEEKS_KEY) || '0', 10) || 0;
+  }
+  function loadBodyData() {
+    try { return JSON.parse(localStorage.getItem(BODY_DATA_KEY) || '[]'); } catch(e) { return []; }
+  }
+  function saveBodyData() {
+    localStorage.setItem(BODY_DATA_KEY, JSON.stringify(bodyData));
+    touchLastModified();
+    schedulePush();
+  }
+
+  let bodyWeeksCount = loadBodyWeeksCount();
+  let bodyData = loadBodyData();
+
+  function generateBodyWeeks() {
+    const input = document.getElementById('bodyWeeksInput');
+    const n = parseInt(input.value, 10);
+    if (!n || n < 1) { showToast('กรุณาใส่จำนวนสัปดาห์ให้ถูกต้อง'); return; }
+    bodyWeeksCount = n;
+    localStorage.setItem(BODY_WEEKS_KEY, String(n));
+
+    // Keep existing values for weeks that already had data; add blank rows for new weeks.
+    const newData = [];
+    for (let i = 0; i < n; i++) {
+      newData.push(bodyData[i] || { weight: '', waist: '' });
+    }
+    bodyData = newData;
+    saveBodyData();
+    renderBodyWeeks();
+    showToast(`สร้างรายการ ${n} สัปดาห์แล้ว`);
+  }
+
+  function updateBodyWeek(idx, field, value) {
+    if (!bodyData[idx]) bodyData[idx] = { weight: '', waist: '' };
+    bodyData[idx][field] = value;
+    saveBodyData();
+  }
+
+  function renderBodyWeeks() {
+    const card = document.getElementById('bodyWeeksCard');
+    const list = document.getElementById('bodyWeeksList');
+    if (!bodyWeeksCount || bodyWeeksCount < 1) { card.style.display = 'none'; list.innerHTML = ''; return; }
+
+    card.style.display = 'block';
+    document.getElementById('bodyWeeksInput').value = bodyWeeksCount;
+
+    list.innerHTML = '';
+    for (let i = 0; i < bodyWeeksCount; i++) {
+      const d = bodyData[i] || { weight: '', waist: '' };
+      const row = document.createElement('div');
+      row.className = 'body-week-row';
+      row.innerHTML = `
+        <span class="body-week-label">Week ${i + 1}</span>
+        <input type="number" class="body-week-input" placeholder="น้ำหนัก (kg)" step="0.1" min="0" max="500" value="${escHtml(String(d.weight ?? ''))}" data-idx="${i}" data-field="weight">
+        <input type="number" class="body-week-input" placeholder="รอบเอวส่วนล่าง (cm)" step="0.1" min="0" max="300" value="${escHtml(String(d.waist ?? ''))}" data-idx="${i}" data-field="waist">
+      `;
+      list.appendChild(row);
+    }
+    list.querySelectorAll('.body-week-input').forEach(inp => {
+      inp.addEventListener('input', e => {
+        const idx = parseInt(e.target.dataset.idx, 10);
+        const field = e.target.dataset.field;
+        updateBodyWeek(idx, field, e.target.value);
+      });
+    });
+  }
+
+  // =====================================================================
+  // Exercise — 1 week plan
+  //   Dashboard page: shows today's items (read-only)
+  //   Edit page: manage the item list for each day of the week
+  // =====================================================================
+  const EXERCISE_PLAN_KEY = 'exercisePlanData';
+  const EXERCISE_WEIGHT_LABEL_KEY = 'exerciseWeightLabels';
+  const exerciseDayNames = ['จันทร์', 'อังคาร', 'พุธ', 'พฤหัสบดี', 'ศุกร์', 'เสาร์', 'อาทิตย์'];
+
+  // Per-day label for the weight-training session, e.g. "Upper Day", "Leg Day"
+  function loadWeightLabels() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(EXERCISE_WEIGHT_LABEL_KEY) || 'null');
+      if (saved && typeof saved === 'object') return saved;
+    } catch(e) {}
+    return {};
+  }
+  function saveWeightLabels() {
+    localStorage.setItem(EXERCISE_WEIGHT_LABEL_KEY, JSON.stringify(exerciseWeightLabels));
+    touchLastModified();
+    schedulePush();
+  }
+  function updateWeightLabel(dayIdx, value) {
+    exerciseWeightLabels[dayIdx] = value;
+    saveWeightLabels();
+    renderExerciseDashboard();
+  }
+
+  function loadExercisePlan() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(EXERCISE_PLAN_KEY) || 'null');
+      if (saved && typeof saved === 'object') {
+        // Normalize legacy items (added before the weight/cardio split) so
+        // they always have a valid type and a minutes field to render.
+        Object.keys(saved).forEach(k => {
+          saved[k] = (saved[k] || []).map(it => ({
+            id: it.id,
+            name: it.name,
+            minutes: it.minutes || null,
+            type: (it.type === 'weight' || it.type === 'cardio') ? it.type : 'cardio'
+          }));
+        });
+        return saved;
+      }
+    } catch(e) {}
+    const blank = {};
+    for (let i = 0; i < exerciseDayNames.length; i++) blank[i] = [];
+    return blank;
+  }
+  function saveExercisePlan() {
+    localStorage.setItem(EXERCISE_PLAN_KEY, JSON.stringify(exercisePlan));
+    touchLastModified();
+    schedulePush();
+  }
+
+  let exercisePlan = loadExercisePlan();
+  let exerciseWeightLabels = loadWeightLabels();
+  let selectedExerciseEditDay = todayExerciseIndex();
+
+  // JS getDay(): 0=Sun..6=Sat. Convert so 0=Mon..6=Sun to match exerciseDayNames.
+  function todayExerciseIndex() {
+    return (new Date().getDay() + 6) % 7;
+  }
+
+  function selectExerciseEditDay(idx) {
+    selectedExerciseEditDay = idx;
+    renderExerciseEdit();
+  }
+
+  function addExerciseItem(dayIdx, type) {
+    const nameInput = document.getElementById('exerciseNewItem_' + type);
+    const minutesInput = document.getElementById('exerciseNewMinutes_' + type);
+    const name = nameInput.value.trim();
+    const minutes = parseInt(minutesInput.value, 10);
+    if (!name) { showToast('⚠️ กรุณาใส่ชื่อรายการ'); return; }
+    if (!exercisePlan[dayIdx]) exercisePlan[dayIdx] = [];
+    exercisePlan[dayIdx].push({ id: Date.now(), name, minutes: (minutes > 0 ? minutes : null), type });
+    saveExercisePlan();
+    nameInput.value = '';
+    minutesInput.value = '';
+    renderExerciseEdit();
+    renderExerciseDashboard();
+  }
+
+  function deleteExerciseItem(dayIdx, itemId) {
+    exercisePlan[dayIdx] = (exercisePlan[dayIdx] || []).filter(it => it.id !== itemId);
+    saveExercisePlan();
+    renderExerciseEdit();
+    renderExerciseDashboard();
+  }
+
+  function renderExerciseEdit() {
+    // Day picker row
+    const selector = document.getElementById('exerciseDaySelector');
+    selector.innerHTML = exerciseDayNames.map((name, i) => `
+      <button class="day-selector-btn ${i === selectedExerciseEditDay ? 'active' : ''}" onclick="selectExerciseEditDay(${i})">${name}</button>
+    `).join('');
+
+    // Content for the selected day only, split into weight training & cardio
+    const i = selectedExerciseEditDay;
+    const items = exercisePlan[i] || [];
+
+    function buildSection(type, label, icon, placeholder) {
+      const filtered = items.filter(it => it.type === type);
+      const itemsHtml = filtered.length
+        ? filtered.map(it => `
+          <div class="exercise-item-row">
+            <span class="exercise-item-name">${escHtml(it.name)}${it.minutes ? `<span class="exercise-item-min">${it.minutes} นาที</span>` : ''}</span>
+            <button class="btn-tpl-del" onclick="deleteExerciseItem(${i}, ${it.id})">✕</button>
+          </div>`).join('')
+        : '<div class="exercise-empty">ยังไม่มีรายการ</div>';
+
+      // Weight training gets an editable heading to name the session (Upper Day, Leg Day, ...)
+      const dayLabelHtml = type === 'weight'
+        ? `<input class="exercise-day-title-input" type="text" id="exerciseWeightLabel" placeholder="ใส่ชื่อวัน เช่น Upper Day, Leg Day" maxlength="40" value="${escHtml(exerciseWeightLabels[i] || '')}">`
+        : '';
+
+      return `
+        <div class="add-card exercise-day-card">
+          <h2>${icon} ${label} <span class="exercise-day-count">${filtered.length} รายการ</span></h2>
+          ${dayLabelHtml}
+          <div class="exercise-item-list">${itemsHtml}</div>
+          <div class="input-row">
+            <input class="input-name" type="text" id="exerciseNewItem_${type}" placeholder="${placeholder}" maxlength="80">
+            <input class="input-cal" type="number" id="exerciseNewMinutes_${type}" placeholder="กี่นาที" min="0" max="600">
+          </div>
+          <button class="btn-add" onclick="addExerciseItem(${i}, '${type}')">+ เพิ่ม${label}</button>
+        </div>`;
+    }
+
+    document.getElementById('exerciseEditDayContent').innerHTML =
+      buildSection('weight', 'เวทเทรนนิ่ง', '🏋️', 'เช่น สควอท 3 เซ็ต') +
+      buildSection('cardio', 'คาร์ดิโอ', '🏃', 'เช่น วิ่ง');
+
+    ['weight', 'cardio'].forEach(type => {
+      const inp = document.getElementById('exerciseNewItem_' + type);
+      if (inp) inp.addEventListener('keydown', e => { if (e.key === 'Enter') addExerciseItem(i, type); });
+    });
+
+    const labelInp = document.getElementById('exerciseWeightLabel');
+    if (labelInp) labelInp.addEventListener('input', e => updateWeightLabel(i, e.target.value));
+  }
+
+  function renderExerciseDashboard() {
+    const idx = todayExerciseIndex();
+    document.getElementById('exerciseTodayTitle').textContent = `วันนี้ (${exerciseDayNames[idx]}) ต้องทำอะไรบ้าง`;
+    const items = exercisePlan[idx] || [];
+    const list = document.getElementById('exerciseTodayList');
+
+    if (items.length === 0) {
+      list.innerHTML = '<div class="exercise-empty">วันนี้ยังไม่มีรายการ ลองไปเพิ่มที่หน้า Edit รายการได้เลย</div>';
+      return;
+    }
+
+    function buildGroup(type, label, icon) {
+      const filtered = items.filter(it => it.type === type);
+      if (filtered.length === 0) return '';
+      const dayLabel = type === 'weight' && exerciseWeightLabels[idx] ? ` — ${escHtml(exerciseWeightLabels[idx])}` : '';
+      return `
+        <div class="exercise-group">
+          <div class="exercise-group-title">${icon} ${label}${dayLabel}</div>
+          ${filtered.map(it => `
+            <div class="exercise-day-row">
+              <span class="exercise-day-label">${escHtml(it.name)}</span>
+              ${it.minutes ? `<span class="exercise-day-min">${it.minutes} นาที</span>` : ''}
+            </div>`).join('')}
+        </div>`;
+    }
+
+    list.innerHTML = buildGroup('weight', 'เวทเทรนนิ่ง', '🏋️') + buildGroup('cardio', 'คาร์ดิโอ', '🏃');
+  }
+
+  function switchExercisePage(page) {
+    document.querySelectorAll('#section-exercise .page-section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('#section-exercise .top-tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('page-exercise-' + page).classList.add('active');
+    document.getElementById('navExercise' + page.charAt(0).toUpperCase() + page.slice(1)).classList.add('active');
+    localStorage.setItem('activeExerciseTab', page);
+  }
+
+
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2400);
+  }
+
+  // Enter key support
+  document.getElementById('foodCal').addEventListener('keydown', e => { if (e.key === 'Enter') addFood(); });
+  document.getElementById('foodName').addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('foodCal').focus(); });
+
+  // Pull from cloud on load, then render
+  (async () => {
+    setSyncIcon('syncing');
+    const pulled = await pullFromCloud();
+
+    // Drop any data from before this Mon–Sun week now that everything has
+    // had a chance to sync down first.
+    pruneOldWeeks();
+
+    // Reload state from localStorage after pull
+    goal = parseInt(localStorage.getItem('kcalGoal') || '2000');
+    document.getElementById('goalInput').value = goal;
+    foods = loadDay(TODAY_KEY);
+    templates = loadTemplates();
+    bodyWeeksCount = loadBodyWeeksCount();
+    bodyData = loadBodyData();
+    exercisePlan = loadExercisePlan();
+    exerciseWeightLabels = loadWeightLabels();
+
+    render();
+    renderTemplates();
+    renderBodyWeeks();
+    renderExerciseEdit();
+    renderExerciseDashboard();
+    switchPage('dashboard');
+    switchExercisePage(localStorage.getItem('activeExerciseTab') || 'dashboard');
+    switchSection(localStorage.getItem('activeSection') || 'food');
+    if (pulled) setSyncIcon('ok');
+  })();
+
+  // Auto-pull when tab becomes visible again (switching back from iPad/phone)
+  document.addEventListener('visibilitychange', async () => {
+    if (document.visibilityState === 'visible') {
+      const pulled = await pullFromCloud();
+      if (pulled) {
+        goal = parseInt(localStorage.getItem('kcalGoal') || '2000');
+        document.getElementById('goalInput').value = goal;
+        foods = loadDay(TODAY_KEY);
+        templates = loadTemplates();
+        bodyWeeksCount = loadBodyWeeksCount();
+        bodyData = loadBodyData();
+        exercisePlan = loadExercisePlan();
+        exerciseWeightLabels = loadWeightLabels();
+        render();
+        renderTemplates();
+        renderBodyWeeks();
+        renderExerciseEdit();
+        renderExerciseDashboard();
+      }
+    } else {
+      // Tab/app is being hidden (e.g. switching to iPad) — push any pending
+      // edit right away instead of waiting for the debounce timer.
+      flushPushNow();
+    }
+  });
+
+  // Also flush on page unload/refresh as a last-resort safety net
+  window.addEventListener('pagehide', flushPushNow);
+</script>
+
+
+
+</body></html>
